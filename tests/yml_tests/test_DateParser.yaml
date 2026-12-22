@@ -81,13 +81,13 @@ tests:
       date: yesterday+morning
       expected file: json
       expected code: 200
-      expected error: parsed
+      expected date: parsed
 
   - yesterday evening:
       date: yesterday+evening
       expected file: json
       expected code: 200
-      expected error: parsed
+      expected date: parsed
 
   - 7daysago no spaces:
       date: 7daysago
@@ -434,7 +434,7 @@ tests:
       date: last+Sunday
       expected file: json
       expected code: 200
-      expected error: parsed
+      expected date: parsed
 
   - Tuesday:
       date: Tuesday
