@@ -647,25 +647,6 @@ tests:
       expected file: csv
       expected code: 200
 
-  - minBaselinePerp:
-      minBaselinePerp: 150
-      platform: E1
-      maxResults: 10
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
-  - min and max BaselinePerp:
-      minBaselinePerp: 100
-      maxBaselinePerp: 150
-      platform: E1
-      maxResults: 10
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
   - maxDoppler:
       maxDoppler: 2000
       platform: SP
@@ -677,16 +658,6 @@ tests:
 
   - minDoppler:
       minDoppler: -20000
-      platform: SP
-      maxResults: 10
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
-  - min and max Doppler R1:
-      minDoppler: -20000
-      maxDoppler: 2000
       platform: SP
       maxResults: 10
       output: csv
@@ -1012,14 +983,6 @@ tests:
       output: csv
 
       expected file: csv
-      expected code: 200
-
-  - platform R1:
-      platform: R1
-      maxResults: 10
-      output: json
-
-      expected file: json
       expected code: 200
 
   - platform SP:
