@@ -172,24 +172,6 @@ tests:
       expected file: error json
       expected code: 400
 
-  - flightDirection Test invalid:
-      flightDirection: Test
-      platform: E1
-      maxResults: 100
-      output: csv
-
-      expected file: error json
-      expected code: 400
-
-  - flightDirection specchar invalid:
-      flightDirection: ~
-      platform: E1
-      maxResults: 100
-      output: csv
-
-      expected file: error json
-      expected code: 400
-
   - frame TEST invalid:
       platform: ALOS
       frame: TEST

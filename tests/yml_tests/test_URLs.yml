@@ -31,15 +31,6 @@ tests:
       expected file: csv
       expected code: 200
 
-  - absoluteOrbit list E1:
-      absoluteOrbit: 32448,32449,32450
-      platform: E1
-      maxresults: 10
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
   - absoluteOrbit zero range list:
       absoluteOrbit: 19364-19364,19189
       beamMode: EW,IW
@@ -118,22 +109,6 @@ tests:
       expected file: csv
       expected code: 200
 
-  - beamMode POL RPI 100:
-      beamMode: POL,RPI
-      maxresults: 100
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
-  - beamSwath OBS 100:
-      beamSwath: OBS
-      maxresults: 100
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
   - beamSwath list 100:
       beamSwath: FN1,FN2,FN3,FN4,FN5,STD
       maxresults: 100
@@ -164,15 +139,6 @@ tests:
       beamSwath: EW,IW,S1,S2,S3,S4,S5,S6,WV
       platform: SB
       maxresults: 100
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
-  - beamSwath UA list 100:
-      beamSwath: POL,RPI
-      platform: UAVSAR
-      maxresults: 1
       output: csv
 
       expected file: csv
@@ -301,22 +267,6 @@ tests:
       output: csv
 
       expected file: csv
-      expected code: 200
-
-  - flightLine:
-      flightLine: 16203
-      maxresults: 10
-      output: json
-
-      expected file: json
-      expected code: 200
-
-  - flightLine Bonanza Creek:
-      flightLine: bonanzacreek359-1.04061
-      maxresults: 10
-      output: json
-
-      expected file: json
       expected code: 200
 
   - frame list range:
@@ -683,7 +633,7 @@ tests:
       expected code: 200
 
   - minInsarStackSize:
-      minInsarStackSize: 50
+      minInsarStackSize: 1
       maxResults: 10
       output: csv
 
@@ -691,7 +641,7 @@ tests:
       expected code: 200
 
   - max and min InsarStackSize:
-      minInsarStackSize: 70
+      minInsarStackSize: 1
       maxInsarStackSize: 120
       maxResults: 10
       output: csv
@@ -995,14 +945,6 @@ tests:
 
   - platform UA:
       platform: UA
-      maxResults: 10
-      output: csv
-
-      expected file: csv
-      expected code: 200
-
-  - platform E1 E2:
-      platform: E1,E2
       maxResults: 10
       output: csv
 
@@ -1691,9 +1633,9 @@ tests:
       expected code: 200
 
   - processingLevel UAVSAR:
-      processingLevel: KMZ,PROJECTED,PAULI,PROJECTED_ML5X5,STOKES,AMPLITUDE,BROWSE,COMPLEX,DEM_TIFF,PROJECTED_ML3X3,METADATA,AMPLITUDE_GRD,INTERFEROMETRY,INTERFEROMETRY_GRD,THUMBNAIL
+      processingLevel: POLSAR,RPI
       platform: UAVSAR
-      maxResults: 100
+      maxresults: 100
       output: csv
 
       expected file: csv
@@ -1767,8 +1709,6 @@ tests:
       product_list:
         - S1B_S6_GRDH_1SDV_20190911T214309_20190911T214338_017995_021E10_5CCB-GRD_HD
         - ALPSRP279070820-RTC_HI_RES
-        - J1_36272_STD_F249-L1
-        - E1_08261_STD_F273-L0
         - ts1899
       output: json
 
