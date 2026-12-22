@@ -785,24 +785,6 @@ class test_URL_Manager:
                 # ALOS
                 if platform in ["ALOS", "A3"]:
                     json_dict["Platform"][i] = "ALOS"
-                # AIRSAR
-                elif platform in ["AIRSAR", "AS"]:
-                    json_dict["Platform"][i] = "AIRSAR"
-                # ERS
-                elif platform in ["ERS"]:
-                    json_dict["Platform"][i] = "ERS"
-                # ERS-1
-                elif platform in ["ERS-1", "E1"]:
-                    json_dict["Platform"][i] = "ERS-1"
-                # ERS-2
-                elif platform in ["ERS-2", "E2"]:
-                    json_dict["Platform"][i] = "ERS-2"
-                # JERS-1
-                elif platform in ["JERS-1", "J1"]:
-                    json_dict["Platform"][i] = "JERS-1"
-                # RADARSAT-1
-                elif platform in ["RADARSAT-1", "R1"]:
-                    json_dict["Platform"][i] = "RADARSAT-1"
                 # SEASAT
                 elif platform in ["SEASAT", "SS"]:
                     json_dict["Platform"][i] = "SEASAT"
