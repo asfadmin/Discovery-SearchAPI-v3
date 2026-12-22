@@ -1901,8 +1901,8 @@ tests:
       expected code: 200
 
   - start Zdate end count:
-      start: "2005-01-01T00:00:00Z"
-      end: "2006-01-01T01:00:00Z"
+      start: "2015-01-01T00:00:00Z"
+      end: "2016-01-01T01:00:00Z"
       output: count
 
       expected file: count
