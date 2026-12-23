@@ -26,6 +26,11 @@ and uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 -->
 -----
+## [1.0.26](https://github.com/asfadmin/Discovery-SearchAPI-v3/compare/v1.0.25...v1.0.26)
+### Fixed
+    - sanitize `reference` keyword for baseline endpoint when specifying `output=python`
+-----
+-----
 ## [1.0.25](https://github.com/asfadmin/Discovery-SearchAPI-v3/compare/v1.0.24...v1.0.25)
 ### Changed
     - Replaced placeholder DOI with real DOI in CITATION.cff 
