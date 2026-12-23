@@ -1,14 +1,13 @@
-from typing import Literal
-import requests
 import json
-import asf_search as asf
+import re
+from datetime import datetime
+from typing import Literal
 
+import asf_search as asf
+import requests
 from fastapi import HTTPException
 
-from datetime import datetime
-
-from . import constants
-from . import asf_env
+from . import asf_env, constants
 
 asf_search_script_template = """## This script requires that the asf-search python module is installed
 ## to install, run the following in a terminal
@@ -182,8 +181,13 @@ def get_asf_search_script(
         file_name = make_filename("py", prefix="asf-search-script")
         output_script = asf_search_script_template.format(file_name, opts_str)
     else:
+        reference = re.sub(
+            r"[^a-zA-Z0-9\.\-\_]", "", reference
+        )  # strip any non-aplhanumeric/./-/_ characters
         file_name = make_filename("py", prefix="asf-search-baseline-script")
-        output_script = asf_search_baseline_script_template.format(file_name, reference, opts_str)
+        output_script = asf_search_baseline_script_template.format(
+            file_name, reference, opts_str
+        )
     return file_name, output_script
 
 
